@@ -73,9 +73,9 @@ function App() {
 
   // User uploaded photos swapped in exactly
   const IMAGES = {
-    couple1: '/photo1.jpg', // Polaroid 1 (First user photo)
-    couple2: '/photo2.jpg', // Polaroid 2 (Second user photo)
-    couple3: '/photo3.jpg', // Polaroid 3 (Third user photo)
+    couple1: 'photo1.jpg', // Polaroid 1 (First user photo)
+    couple2: 'photo2.jpg', // Polaroid 2 (Second user photo)
+    couple3: 'photo3.jpg', // Polaroid 3 (Third user photo)
   };
 
   // Initialize YT Player on load
@@ -446,7 +446,7 @@ function App() {
                     loop 
                     controls
                     className="w-full h-full object-cover"
-                    src="/video_user.mp4" 
+                    src="video_user.mp4" 
                   />
                 </div>
               </section>
@@ -710,7 +710,7 @@ function App() {
                     title="Click bouquet for flying roses! 🌹"
                   >
                     <img 
-                      src="/rose_bouquet.png" 
+                      src="rose_bouquet.png" 
                       alt="Vintage Rose Bouquet Sticker" 
                       className="w-full h-full object-contain rotate-[-4deg]"
                     />

@@ -45,7 +45,7 @@ const PasswordScreen = ({ onCorrectPassword }) => {
       <div 
         className="absolute inset-0 bg-cover bg-center z-0 transition-transform duration-700"
         style={{ 
-          backgroundImage: 'url("/bg_original.jpg")',
+          backgroundImage: 'url("bg_original.jpg")',
           transform: unlocked ? 'scale(1.05)' : 'scale(1)'
         }}
       />
