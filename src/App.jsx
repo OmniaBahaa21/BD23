@@ -927,11 +927,11 @@ function App() {
 
                     {/* Marker 1: Peace University (Single Focused Memory) */}
                     <div 
-                      onClick={() => setSelectedMarkerPhoto('/salam_uni.jpg')}
+                      onClick={() => setSelectedMarkerPhoto('salam_uni.jpg')}
                       onTouchEnd={(e) => {
                         e.stopPropagation();
                         e.preventDefault();
-                        setSelectedMarkerPhoto('/salam_uni.jpg');
+                        setSelectedMarkerPhoto('salam_uni.jpg');
                       }}
                       onMouseDown={(e) => e.stopPropagation()}
                       onTouchStart={(e) => e.stopPropagation()}
@@ -1109,7 +1109,7 @@ function App() {
               className="absolute select-none pointer-events-none"
             >
               <img 
-                src="/kiss_mark.svg" 
+                src="kiss_mark.svg" 
                 alt="Lipstick Kiss Mark" 
                 className="w-16 h-16 object-contain select-none pointer-events-none filter drop-shadow-[0_4px_10px_rgba(220,20,60,0.45)]"
               />
